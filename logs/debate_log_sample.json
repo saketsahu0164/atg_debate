@@ -1,0 +1,4 @@
+{"timestamp": "2025-10-27T10:00:01", "node": "scientist", "data": {"rounds": 1, "next_speaker": "philosopher", "messages": [{"author": "Scientist", "content": "Empirical evidence suggests consciousness requires biological substrates..."}]}}
+{"timestamp": "2025-10-27T10:01:05", "node": "memory", "data": {"memory_slice": "The Scientist argued that biological substrates are necessary for consciousness."}}
+{"timestamp": "2025-10-27T10:02:10", "node": "philosopher", "data": {"rounds": 2, "next_speaker": "scientist", "messages": [{"author": "Philosopher", "content": "But what is 'biological' other than a specific arrangement of information?"}]}}
+{"timestamp": "2025-10-27T10:05:00", "node": "judge", "data": {"winner_report": "Summary: The debate explored functionalism vs biological essentialism. Winner: Scientist. Reason: The scientist maintained a higher degree of logical coherence regarding current physical constraints."}}

@@ -1,0 +1,7 @@
+langgraph
+python-dotenv
+openai
+pydantic
+langchain-groq
+langchain
+langchain-community
